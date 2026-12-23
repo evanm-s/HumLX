@@ -205,6 +205,7 @@ pub fn bundled() -> Vec<Profile> {
         include_str!("../fixtures/generic-bi-colour-panel.json"),
         include_str!("../fixtures/event-lighting-lm6x15.json"),
         include_str!("../fixtures/philips-showline-sl-wash-180-rgbw.json"),
+        include_str!("../fixtures/shehds-led-beam-wash-7x40w-rgbl-zoom.json"),
     ];
     let mut profiles: Vec<Profile> = SOURCES
         .iter()
@@ -317,11 +318,14 @@ mod tests {
     #[test]
     fn bundled_profiles_load() {
         let library = Library::with_bundled();
-        assert_eq!(library.profiles().len(), 9);
+        assert_eq!(library.profiles().len(), 10);
         let wash = library.get("philips-showline/sl-wash-180-rgbw").expect("sl wash 180");
         assert_eq!(wash.mode("8-bit (16ch)").unwrap().channels.len(), 16);
         assert_eq!(wash.mode("16-bit (23ch)").unwrap().channels.len(), 23);
         assert_eq!(wash.mode("HSIC (16ch)").unwrap().channels.len(), 16);
+        let bee = library.get("shehds/led-beam-wash-7x40w-rgbl-zoom").expect("shehds 7x40w");
+        assert_eq!(bee.mode("24ch").unwrap().channels.len(), 24);
+        assert_eq!(bee.mode("54ch").unwrap().channels.len(), 54);
         let resolume = library.get(RESOLUME).expect("resolume");
         assert_eq!(resolume.mode("OSC").unwrap().channels.len(), 3);
         let par = library.get("generic/rgbw-par").expect("rgbw par");
@@ -340,7 +344,7 @@ mod tests {
         let mut dimmer = library.get("generic/dimmer").unwrap().clone();
         dimmer.categories = vec!["Replaced".into()];
         library.insert(dimmer);
-        assert_eq!(library.profiles().len(), 9);
+        assert_eq!(library.profiles().len(), 10);
         assert_eq!(library.get("generic/dimmer").unwrap().categories, vec!["Replaced"]);
     }
 

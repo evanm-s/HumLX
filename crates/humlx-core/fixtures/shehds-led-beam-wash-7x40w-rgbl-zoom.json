@@ -1,0 +1,1939 @@
+{
+  "manufacturer": "SHEHDS",
+  "model": "LED Beam+Wash 7x40W RGBL Zoom",
+  "categories": [
+    "Moving Head"
+  ],
+  "modes": [
+    {
+      "name": "24ch",
+      "channels": [
+        {
+          "name": "Pan",
+          "attribute": "pan",
+          "default": 128
+        },
+        {
+          "name": "Tilt",
+          "attribute": "tilt",
+          "default": 128
+        },
+        {
+          "name": "P/T speed",
+          "attribute": "pan_tilt_speed",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 255,
+              "label": "Fast to slow"
+            }
+          ]
+        },
+        {
+          "name": "Dimmer",
+          "attribute": "intensity"
+        },
+        {
+          "name": "Strobe",
+          "attribute": "shutter",
+          "default": 32,
+          "highlight": 32,
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 31,
+              "label": "Closed"
+            },
+            {
+              "from": 32,
+              "to": 63,
+              "label": "Open"
+            },
+            {
+              "from": 64,
+              "to": 95,
+              "label": "Strobe slow to fast"
+            },
+            {
+              "from": 96,
+              "to": 127,
+              "label": "Open"
+            },
+            {
+              "from": 128,
+              "to": 159,
+              "label": "Random flash slow"
+            },
+            {
+              "from": 160,
+              "to": 191,
+              "label": "Open"
+            },
+            {
+              "from": 192,
+              "to": 223,
+              "label": "Random flash medium"
+            },
+            {
+              "from": 224,
+              "to": 255,
+              "label": "Open"
+            }
+          ]
+        },
+        {
+          "name": "Red",
+          "attribute": "red"
+        },
+        {
+          "name": "Green",
+          "attribute": "green"
+        },
+        {
+          "name": "Blue",
+          "attribute": "blue"
+        },
+        {
+          "name": "Lime",
+          "attribute": "lime"
+        },
+        {
+          "name": "Zoom",
+          "attribute": "zoom",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 255,
+              "label": "Narrow to wide (5.8 to 27.4 degrees)"
+            }
+          ]
+        },
+        {
+          "name": "CTO",
+          "attribute": "color_temperature",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 255,
+              "label": "2700K to 10000K"
+            }
+          ]
+        },
+        {
+          "name": "Built-in colour",
+          "attribute": "color_wheel",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 9,
+              "label": "Off (RGBL channels)"
+            },
+            {
+              "from": 10,
+              "to": 19,
+              "label": "Red"
+            },
+            {
+              "from": 20,
+              "to": 29,
+              "label": "Green"
+            },
+            {
+              "from": 30,
+              "to": 39,
+              "label": "Blue"
+            },
+            {
+              "from": 40,
+              "to": 49,
+              "label": "White"
+            },
+            {
+              "from": 50,
+              "to": 59,
+              "label": "Yellow"
+            },
+            {
+              "from": 60,
+              "to": 69,
+              "label": "Purple"
+            },
+            {
+              "from": 70,
+              "to": 79,
+              "label": "Sky blue"
+            },
+            {
+              "from": 80,
+              "to": 89,
+              "label": "Ivory white"
+            },
+            {
+              "from": 90,
+              "to": 99,
+              "label": "Siena"
+            },
+            {
+              "from": 100,
+              "to": 109,
+              "label": "Cinnamon"
+            },
+            {
+              "from": 110,
+              "to": 119,
+              "label": "Orange"
+            },
+            {
+              "from": 120,
+              "to": 129,
+              "label": "Scarlet"
+            },
+            {
+              "from": 130,
+              "to": 139,
+              "label": "Cherry red"
+            },
+            {
+              "from": 140,
+              "to": 149,
+              "label": "Raspberry red"
+            },
+            {
+              "from": 150,
+              "to": 159,
+              "label": "Lavender"
+            },
+            {
+              "from": 160,
+              "to": 169,
+              "label": "Magenta"
+            },
+            {
+              "from": 170,
+              "to": 179,
+              "label": "Grape purple"
+            },
+            {
+              "from": 180,
+              "to": 189,
+              "label": "Bright purple"
+            },
+            {
+              "from": 190,
+              "to": 199,
+              "label": "Egyptian blue"
+            },
+            {
+              "from": 200,
+              "to": 209,
+              "label": "Bright blue"
+            },
+            {
+              "from": 210,
+              "to": 219,
+              "label": "Just blue"
+            },
+            {
+              "from": 220,
+              "to": 229,
+              "label": "Light blue"
+            },
+            {
+              "from": 230,
+              "to": 239,
+              "label": "Electric blue"
+            },
+            {
+              "from": 240,
+              "to": 249,
+              "label": "Sea blue"
+            },
+            {
+              "from": 250,
+              "to": 255,
+              "label": "Light blue"
+            }
+          ]
+        },
+        {
+          "name": "Pixel effect",
+          "attribute": "effect",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 9,
+              "label": "Off"
+            },
+            {
+              "from": 10,
+              "to": 19,
+              "label": "Single diagonal static"
+            },
+            {
+              "from": 20,
+              "to": 29,
+              "label": "One character static"
+            },
+            {
+              "from": 30,
+              "to": 39,
+              "label": "Triangle static"
+            },
+            {
+              "from": 40,
+              "to": 49,
+              "label": "Pendulum static"
+            },
+            {
+              "from": 50,
+              "to": 59,
+              "label": "Single flow"
+            },
+            {
+              "from": 60,
+              "to": 69,
+              "label": "2 flowing water"
+            },
+            {
+              "from": 70,
+              "to": 79,
+              "label": "2 pendulum water flow"
+            },
+            {
+              "from": 80,
+              "to": 89,
+              "label": "3 pendulum water flow"
+            },
+            {
+              "from": 90,
+              "to": 99,
+              "label": "3 trailing water flow"
+            },
+            {
+              "from": 100,
+              "to": 109,
+              "label": "3 pendulum tail flow"
+            },
+            {
+              "from": 110,
+              "to": 119,
+              "label": "Single diagonal flow"
+            },
+            {
+              "from": 120,
+              "to": 129,
+              "label": "Two diagonal flow"
+            },
+            {
+              "from": 130,
+              "to": 139,
+              "label": "Linear flow"
+            },
+            {
+              "from": 140,
+              "to": 149,
+              "label": "X-shaped flow"
+            },
+            {
+              "from": 150,
+              "to": 159,
+              "label": "Wavy water flow"
+            },
+            {
+              "from": 160,
+              "to": 169,
+              "label": "Inner/outer switching"
+            },
+            {
+              "from": 170,
+              "to": 179,
+              "label": "Rotating blooming points"
+            },
+            {
+              "from": 180,
+              "to": 189,
+              "label": "Continuous blooming points"
+            },
+            {
+              "from": 190,
+              "to": 199,
+              "label": "Petal rotation points"
+            },
+            {
+              "from": 200,
+              "to": 209,
+              "label": "Outer ring colourful flow"
+            },
+            {
+              "from": 210,
+              "to": 255,
+              "label": "Off"
+            }
+          ]
+        },
+        {
+          "name": "Effect speed",
+          "attribute": "speed",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 255,
+              "label": "Slow to fast"
+            }
+          ]
+        },
+        {
+          "name": "Effect fade",
+          "attribute": "generic",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 255,
+              "label": "Effect speed"
+            }
+          ]
+        },
+        {
+          "name": "Background colour",
+          "attribute": "generic",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 255,
+              "label": "Background colour macro"
+            }
+          ]
+        },
+        {
+          "name": "Function",
+          "attribute": "control",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 10,
+              "label": "No function"
+            },
+            {
+              "from": 11,
+              "to": 20,
+              "label": "Dim curve index"
+            },
+            {
+              "from": 21,
+              "to": 30,
+              "label": "Dim curve linear"
+            },
+            {
+              "from": 31,
+              "to": 40,
+              "label": "Dim curve inverse index"
+            },
+            {
+              "from": 41,
+              "to": 50,
+              "label": "Dim curve S-curve"
+            },
+            {
+              "from": 51,
+              "to": 80,
+              "label": "No function"
+            },
+            {
+              "from": 81,
+              "to": 90,
+              "label": "Auto mode fast to slow"
+            },
+            {
+              "from": 91,
+              "to": 100,
+              "label": "Sound mode"
+            },
+            {
+              "from": 101,
+              "to": 110,
+              "label": "No function"
+            },
+            {
+              "from": 111,
+              "to": 120,
+              "label": "Pan invert on"
+            },
+            {
+              "from": 121,
+              "to": 130,
+              "label": "Pan invert off"
+            },
+            {
+              "from": 131,
+              "to": 140,
+              "label": "Tilt invert on"
+            },
+            {
+              "from": 141,
+              "to": 150,
+              "label": "Tilt invert off"
+            },
+            {
+              "from": 151,
+              "to": 160,
+              "label": "Reset all motors"
+            },
+            {
+              "from": 161,
+              "to": 255,
+              "label": "No function"
+            }
+          ]
+        },
+        {
+          "name": "Ring dimmer",
+          "attribute": "generic"
+        },
+        {
+          "name": "Ring strobe",
+          "attribute": "generic",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 49,
+              "label": "Open"
+            },
+            {
+              "from": 50,
+              "to": 200,
+              "label": "Strobe"
+            },
+            {
+              "from": 201,
+              "to": 210,
+              "label": "Open"
+            },
+            {
+              "from": 211,
+              "to": 255,
+              "label": "Random flicker"
+            }
+          ]
+        },
+        {
+          "name": "Ring red",
+          "attribute": "generic"
+        },
+        {
+          "name": "Ring green",
+          "attribute": "generic"
+        },
+        {
+          "name": "Ring blue",
+          "attribute": "generic"
+        },
+        {
+          "name": "Ring effect",
+          "attribute": "generic",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 2,
+              "label": "Off"
+            },
+            {
+              "from": 3,
+              "to": 5,
+              "label": "Ring effect 1"
+            },
+            {
+              "from": 6,
+              "to": 8,
+              "label": "Ring effect 2"
+            },
+            {
+              "from": 9,
+              "to": 11,
+              "label": "Ring effect 3"
+            },
+            {
+              "from": 12,
+              "to": 14,
+              "label": "Ring effect 4"
+            },
+            {
+              "from": 15,
+              "to": 17,
+              "label": "Ring effect 5"
+            },
+            {
+              "from": 18,
+              "to": 20,
+              "label": "Ring effect 6"
+            },
+            {
+              "from": 21,
+              "to": 23,
+              "label": "Ring effect 7"
+            },
+            {
+              "from": 24,
+              "to": 26,
+              "label": "Ring effect 8"
+            },
+            {
+              "from": 27,
+              "to": 29,
+              "label": "Ring effect 9"
+            },
+            {
+              "from": 30,
+              "to": 32,
+              "label": "Ring effect 10"
+            },
+            {
+              "from": 33,
+              "to": 35,
+              "label": "Ring effect 11"
+            },
+            {
+              "from": 36,
+              "to": 38,
+              "label": "Ring effect 12"
+            },
+            {
+              "from": 39,
+              "to": 41,
+              "label": "Ring effect 13"
+            },
+            {
+              "from": 42,
+              "to": 44,
+              "label": "Ring effect 14"
+            },
+            {
+              "from": 45,
+              "to": 47,
+              "label": "Ring effect 15"
+            },
+            {
+              "from": 48,
+              "to": 50,
+              "label": "Ring effect 16"
+            },
+            {
+              "from": 51,
+              "to": 53,
+              "label": "Ring effect 17"
+            },
+            {
+              "from": 54,
+              "to": 56,
+              "label": "Ring effect 18"
+            },
+            {
+              "from": 57,
+              "to": 59,
+              "label": "Ring effect 19"
+            },
+            {
+              "from": 60,
+              "to": 62,
+              "label": "Ring effect 20"
+            },
+            {
+              "from": 63,
+              "to": 65,
+              "label": "Ring effect 21"
+            },
+            {
+              "from": 66,
+              "to": 68,
+              "label": "Ring effect 22"
+            },
+            {
+              "from": 69,
+              "to": 71,
+              "label": "Ring effect 23"
+            },
+            {
+              "from": 72,
+              "to": 74,
+              "label": "Ring effect 24"
+            },
+            {
+              "from": 75,
+              "to": 77,
+              "label": "Ring effect 25"
+            },
+            {
+              "from": 78,
+              "to": 80,
+              "label": "Ring effect 26"
+            },
+            {
+              "from": 81,
+              "to": 83,
+              "label": "Ring effect 27"
+            },
+            {
+              "from": 84,
+              "to": 86,
+              "label": "Ring effect 28"
+            },
+            {
+              "from": 87,
+              "to": 89,
+              "label": "Ring effect 29"
+            },
+            {
+              "from": 90,
+              "to": 92,
+              "label": "Ring effect 30"
+            },
+            {
+              "from": 93,
+              "to": 95,
+              "label": "Ring effect 31"
+            },
+            {
+              "from": 96,
+              "to": 98,
+              "label": "Ring effect 32"
+            },
+            {
+              "from": 99,
+              "to": 101,
+              "label": "Ring effect 33"
+            },
+            {
+              "from": 102,
+              "to": 104,
+              "label": "Ring effect 34"
+            },
+            {
+              "from": 105,
+              "to": 107,
+              "label": "Ring effect 35"
+            },
+            {
+              "from": 108,
+              "to": 110,
+              "label": "Ring effect 36"
+            },
+            {
+              "from": 111,
+              "to": 113,
+              "label": "Ring effect 37"
+            },
+            {
+              "from": 114,
+              "to": 116,
+              "label": "Ring effect 38"
+            },
+            {
+              "from": 117,
+              "to": 119,
+              "label": "Ring effect 39"
+            },
+            {
+              "from": 120,
+              "to": 122,
+              "label": "Ring effect 40"
+            },
+            {
+              "from": 123,
+              "to": 125,
+              "label": "Ring effect 41"
+            },
+            {
+              "from": 126,
+              "to": 128,
+              "label": "Ring effect 42"
+            },
+            {
+              "from": 129,
+              "to": 131,
+              "label": "Ring effect 43"
+            },
+            {
+              "from": 132,
+              "to": 134,
+              "label": "Ring effect 44"
+            },
+            {
+              "from": 135,
+              "to": 137,
+              "label": "Ring effect 45"
+            },
+            {
+              "from": 138,
+              "to": 140,
+              "label": "Ring effect 46"
+            },
+            {
+              "from": 141,
+              "to": 143,
+              "label": "Ring effect 47"
+            },
+            {
+              "from": 144,
+              "to": 146,
+              "label": "Ring effect 48"
+            },
+            {
+              "from": 147,
+              "to": 149,
+              "label": "Ring effect 49"
+            },
+            {
+              "from": 150,
+              "to": 152,
+              "label": "Ring effect 50"
+            },
+            {
+              "from": 153,
+              "to": 155,
+              "label": "Ring effect 51"
+            },
+            {
+              "from": 156,
+              "to": 158,
+              "label": "Ring effect 52"
+            },
+            {
+              "from": 159,
+              "to": 161,
+              "label": "Ring effect 53"
+            },
+            {
+              "from": 162,
+              "to": 164,
+              "label": "Ring effect 54"
+            },
+            {
+              "from": 165,
+              "to": 167,
+              "label": "Ring effect 55"
+            },
+            {
+              "from": 168,
+              "to": 170,
+              "label": "Ring effect 56"
+            },
+            {
+              "from": 171,
+              "to": 173,
+              "label": "Ring effect 57"
+            },
+            {
+              "from": 174,
+              "to": 176,
+              "label": "Ring effect 58"
+            },
+            {
+              "from": 177,
+              "to": 179,
+              "label": "Ring effect 59"
+            },
+            {
+              "from": 180,
+              "to": 182,
+              "label": "Ring effect 60"
+            },
+            {
+              "from": 183,
+              "to": 185,
+              "label": "Ring effect 61"
+            },
+            {
+              "from": 186,
+              "to": 188,
+              "label": "Ring effect 62"
+            },
+            {
+              "from": 189,
+              "to": 191,
+              "label": "Ring effect 63"
+            },
+            {
+              "from": 192,
+              "to": 194,
+              "label": "Ring effect 64"
+            },
+            {
+              "from": 195,
+              "to": 197,
+              "label": "Ring effect 65"
+            },
+            {
+              "from": 198,
+              "to": 200,
+              "label": "Ring effect 66"
+            },
+            {
+              "from": 201,
+              "to": 203,
+              "label": "Ring effect 67"
+            },
+            {
+              "from": 204,
+              "to": 206,
+              "label": "Ring effect 68"
+            },
+            {
+              "from": 207,
+              "to": 209,
+              "label": "Ring effect 69"
+            },
+            {
+              "from": 210,
+              "to": 212,
+              "label": "Ring effect 70"
+            },
+            {
+              "from": 213,
+              "to": 215,
+              "label": "Ring effect 71"
+            },
+            {
+              "from": 216,
+              "to": 218,
+              "label": "Ring effect 72"
+            },
+            {
+              "from": 219,
+              "to": 255,
+              "label": "Ring effect 73"
+            }
+          ]
+        },
+        {
+          "name": "Ring effect speed",
+          "attribute": "generic"
+        }
+      ]
+    },
+    {
+      "name": "54ch",
+      "channels": [
+        {
+          "name": "Pan",
+          "attribute": "pan",
+          "default": 128
+        },
+        {
+          "name": "Pan fine",
+          "attribute": "pan",
+          "fineOf": "Pan"
+        },
+        {
+          "name": "Tilt",
+          "attribute": "tilt",
+          "default": 128
+        },
+        {
+          "name": "Tilt fine",
+          "attribute": "tilt",
+          "fineOf": "Tilt"
+        },
+        {
+          "name": "P/T speed",
+          "attribute": "pan_tilt_speed",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 255,
+              "label": "Fast to slow"
+            }
+          ]
+        },
+        {
+          "name": "Dimmer",
+          "attribute": "intensity"
+        },
+        {
+          "name": "Strobe",
+          "attribute": "shutter",
+          "default": 32,
+          "highlight": 32,
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 31,
+              "label": "Closed"
+            },
+            {
+              "from": 32,
+              "to": 63,
+              "label": "Open"
+            },
+            {
+              "from": 64,
+              "to": 95,
+              "label": "Strobe slow to fast"
+            },
+            {
+              "from": 96,
+              "to": 127,
+              "label": "Open"
+            },
+            {
+              "from": 128,
+              "to": 159,
+              "label": "Random flash slow"
+            },
+            {
+              "from": 160,
+              "to": 191,
+              "label": "Open"
+            },
+            {
+              "from": 192,
+              "to": 223,
+              "label": "Random flash medium"
+            },
+            {
+              "from": 224,
+              "to": 255,
+              "label": "Open"
+            }
+          ]
+        },
+        {
+          "name": "Red",
+          "attribute": "red"
+        },
+        {
+          "name": "Green",
+          "attribute": "green"
+        },
+        {
+          "name": "Blue",
+          "attribute": "blue"
+        },
+        {
+          "name": "Lime",
+          "attribute": "lime"
+        },
+        {
+          "name": "Zoom",
+          "attribute": "zoom",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 255,
+              "label": "Narrow to wide (5.8 to 27.4 degrees)"
+            }
+          ]
+        },
+        {
+          "name": "CTO",
+          "attribute": "color_temperature",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 255,
+              "label": "2700K to 10000K"
+            }
+          ]
+        },
+        {
+          "name": "Built-in colour",
+          "attribute": "color_wheel",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 9,
+              "label": "Off (RGBL channels)"
+            },
+            {
+              "from": 10,
+              "to": 19,
+              "label": "Red"
+            },
+            {
+              "from": 20,
+              "to": 29,
+              "label": "Green"
+            },
+            {
+              "from": 30,
+              "to": 39,
+              "label": "Blue"
+            },
+            {
+              "from": 40,
+              "to": 49,
+              "label": "White"
+            },
+            {
+              "from": 50,
+              "to": 59,
+              "label": "Yellow"
+            },
+            {
+              "from": 60,
+              "to": 69,
+              "label": "Purple"
+            },
+            {
+              "from": 70,
+              "to": 79,
+              "label": "Sky blue"
+            },
+            {
+              "from": 80,
+              "to": 89,
+              "label": "Ivory white"
+            },
+            {
+              "from": 90,
+              "to": 99,
+              "label": "Siena"
+            },
+            {
+              "from": 100,
+              "to": 109,
+              "label": "Cinnamon"
+            },
+            {
+              "from": 110,
+              "to": 119,
+              "label": "Orange"
+            },
+            {
+              "from": 120,
+              "to": 129,
+              "label": "Scarlet"
+            },
+            {
+              "from": 130,
+              "to": 139,
+              "label": "Cherry red"
+            },
+            {
+              "from": 140,
+              "to": 149,
+              "label": "Raspberry red"
+            },
+            {
+              "from": 150,
+              "to": 159,
+              "label": "Lavender"
+            },
+            {
+              "from": 160,
+              "to": 169,
+              "label": "Magenta"
+            },
+            {
+              "from": 170,
+              "to": 179,
+              "label": "Grape purple"
+            },
+            {
+              "from": 180,
+              "to": 189,
+              "label": "Bright purple"
+            },
+            {
+              "from": 190,
+              "to": 199,
+              "label": "Egyptian blue"
+            },
+            {
+              "from": 200,
+              "to": 209,
+              "label": "Bright blue"
+            },
+            {
+              "from": 210,
+              "to": 219,
+              "label": "Just blue"
+            },
+            {
+              "from": 220,
+              "to": 229,
+              "label": "Light blue"
+            },
+            {
+              "from": 230,
+              "to": 239,
+              "label": "Electric blue"
+            },
+            {
+              "from": 240,
+              "to": 249,
+              "label": "Sea blue"
+            },
+            {
+              "from": 250,
+              "to": 255,
+              "label": "Light blue"
+            }
+          ]
+        },
+        {
+          "name": "Pixel effect",
+          "attribute": "effect",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 9,
+              "label": "Off"
+            },
+            {
+              "from": 10,
+              "to": 19,
+              "label": "Single diagonal static"
+            },
+            {
+              "from": 20,
+              "to": 29,
+              "label": "One character static"
+            },
+            {
+              "from": 30,
+              "to": 39,
+              "label": "Triangle static"
+            },
+            {
+              "from": 40,
+              "to": 49,
+              "label": "Pendulum static"
+            },
+            {
+              "from": 50,
+              "to": 59,
+              "label": "Single flow"
+            },
+            {
+              "from": 60,
+              "to": 69,
+              "label": "2 flowing water"
+            },
+            {
+              "from": 70,
+              "to": 79,
+              "label": "2 pendulum water flow"
+            },
+            {
+              "from": 80,
+              "to": 89,
+              "label": "3 pendulum water flow"
+            },
+            {
+              "from": 90,
+              "to": 99,
+              "label": "3 trailing water flow"
+            },
+            {
+              "from": 100,
+              "to": 109,
+              "label": "3 pendulum tail flow"
+            },
+            {
+              "from": 110,
+              "to": 119,
+              "label": "Single diagonal flow"
+            },
+            {
+              "from": 120,
+              "to": 129,
+              "label": "Two diagonal flow"
+            },
+            {
+              "from": 130,
+              "to": 139,
+              "label": "Linear flow"
+            },
+            {
+              "from": 140,
+              "to": 149,
+              "label": "X-shaped flow"
+            },
+            {
+              "from": 150,
+              "to": 159,
+              "label": "Wavy water flow"
+            },
+            {
+              "from": 160,
+              "to": 169,
+              "label": "Inner/outer switching"
+            },
+            {
+              "from": 170,
+              "to": 179,
+              "label": "Rotating blooming points"
+            },
+            {
+              "from": 180,
+              "to": 189,
+              "label": "Continuous blooming points"
+            },
+            {
+              "from": 190,
+              "to": 199,
+              "label": "Petal rotation points"
+            },
+            {
+              "from": 200,
+              "to": 209,
+              "label": "Outer ring colourful flow"
+            },
+            {
+              "from": 210,
+              "to": 255,
+              "label": "Off"
+            }
+          ]
+        },
+        {
+          "name": "Effect speed",
+          "attribute": "speed",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 255,
+              "label": "Slow to fast"
+            }
+          ]
+        },
+        {
+          "name": "Effect fade",
+          "attribute": "generic",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 255,
+              "label": "Effect speed"
+            }
+          ]
+        },
+        {
+          "name": "Background colour",
+          "attribute": "generic",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 255,
+              "label": "Background colour macro"
+            }
+          ]
+        },
+        {
+          "name": "Function",
+          "attribute": "control",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 10,
+              "label": "No function"
+            },
+            {
+              "from": 11,
+              "to": 20,
+              "label": "Dim curve index"
+            },
+            {
+              "from": 21,
+              "to": 30,
+              "label": "Dim curve linear"
+            },
+            {
+              "from": 31,
+              "to": 40,
+              "label": "Dim curve inverse index"
+            },
+            {
+              "from": 41,
+              "to": 50,
+              "label": "Dim curve S-curve"
+            },
+            {
+              "from": 51,
+              "to": 80,
+              "label": "No function"
+            },
+            {
+              "from": 81,
+              "to": 90,
+              "label": "Auto mode fast to slow"
+            },
+            {
+              "from": 91,
+              "to": 100,
+              "label": "Sound mode"
+            },
+            {
+              "from": 101,
+              "to": 110,
+              "label": "No function"
+            },
+            {
+              "from": 111,
+              "to": 120,
+              "label": "Pan invert on"
+            },
+            {
+              "from": 121,
+              "to": 130,
+              "label": "Pan invert off"
+            },
+            {
+              "from": 131,
+              "to": 140,
+              "label": "Tilt invert on"
+            },
+            {
+              "from": 141,
+              "to": 150,
+              "label": "Tilt invert off"
+            },
+            {
+              "from": 151,
+              "to": 160,
+              "label": "Reset all motors"
+            },
+            {
+              "from": 161,
+              "to": 255,
+              "label": "No function"
+            }
+          ]
+        },
+        {
+          "name": "Ring dimmer",
+          "attribute": "generic"
+        },
+        {
+          "name": "Ring strobe",
+          "attribute": "generic",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 49,
+              "label": "Open"
+            },
+            {
+              "from": 50,
+              "to": 200,
+              "label": "Strobe"
+            },
+            {
+              "from": 201,
+              "to": 210,
+              "label": "Open"
+            },
+            {
+              "from": 211,
+              "to": 255,
+              "label": "Random flicker"
+            }
+          ]
+        },
+        {
+          "name": "Ring red",
+          "attribute": "generic"
+        },
+        {
+          "name": "Ring green",
+          "attribute": "generic"
+        },
+        {
+          "name": "Ring blue",
+          "attribute": "generic"
+        },
+        {
+          "name": "Ring effect",
+          "attribute": "generic",
+          "capabilities": [
+            {
+              "from": 0,
+              "to": 2,
+              "label": "Off"
+            },
+            {
+              "from": 3,
+              "to": 5,
+              "label": "Ring effect 1"
+            },
+            {
+              "from": 6,
+              "to": 8,
+              "label": "Ring effect 2"
+            },
+            {
+              "from": 9,
+              "to": 11,
+              "label": "Ring effect 3"
+            },
+            {
+              "from": 12,
+              "to": 14,
+              "label": "Ring effect 4"
+            },
+            {
+              "from": 15,
+              "to": 17,
+              "label": "Ring effect 5"
+            },
+            {
+              "from": 18,
+              "to": 20,
+              "label": "Ring effect 6"
+            },
+            {
+              "from": 21,
+              "to": 23,
+              "label": "Ring effect 7"
+            },
+            {
+              "from": 24,
+              "to": 26,
+              "label": "Ring effect 8"
+            },
+            {
+              "from": 27,
+              "to": 29,
+              "label": "Ring effect 9"
+            },
+            {
+              "from": 30,
+              "to": 32,
+              "label": "Ring effect 10"
+            },
+            {
+              "from": 33,
+              "to": 35,
+              "label": "Ring effect 11"
+            },
+            {
+              "from": 36,
+              "to": 38,
+              "label": "Ring effect 12"
+            },
+            {
+              "from": 39,
+              "to": 41,
+              "label": "Ring effect 13"
+            },
+            {
+              "from": 42,
+              "to": 44,
+              "label": "Ring effect 14"
+            },
+            {
+              "from": 45,
+              "to": 47,
+              "label": "Ring effect 15"
+            },
+            {
+              "from": 48,
+              "to": 50,
+              "label": "Ring effect 16"
+            },
+            {
+              "from": 51,
+              "to": 53,
+              "label": "Ring effect 17"
+            },
+            {
+              "from": 54,
+              "to": 56,
+              "label": "Ring effect 18"
+            },
+            {
+              "from": 57,
+              "to": 59,
+              "label": "Ring effect 19"
+            },
+            {
+              "from": 60,
+              "to": 62,
+              "label": "Ring effect 20"
+            },
+            {
+              "from": 63,
+              "to": 65,
+              "label": "Ring effect 21"
+            },
+            {
+              "from": 66,
+              "to": 68,
+              "label": "Ring effect 22"
+            },
+            {
+              "from": 69,
+              "to": 71,
+              "label": "Ring effect 23"
+            },
+            {
+              "from": 72,
+              "to": 74,
+              "label": "Ring effect 24"
+            },
+            {
+              "from": 75,
+              "to": 77,
+              "label": "Ring effect 25"
+            },
+            {
+              "from": 78,
+              "to": 80,
+              "label": "Ring effect 26"
+            },
+            {
+              "from": 81,
+              "to": 83,
+              "label": "Ring effect 27"
+            },
+            {
+              "from": 84,
+              "to": 86,
+              "label": "Ring effect 28"
+            },
+            {
+              "from": 87,
+              "to": 89,
+              "label": "Ring effect 29"
+            },
+            {
+              "from": 90,
+              "to": 92,
+              "label": "Ring effect 30"
+            },
+            {
+              "from": 93,
+              "to": 95,
+              "label": "Ring effect 31"
+            },
+            {
+              "from": 96,
+              "to": 98,
+              "label": "Ring effect 32"
+            },
+            {
+              "from": 99,
+              "to": 101,
+              "label": "Ring effect 33"
+            },
+            {
+              "from": 102,
+              "to": 104,
+              "label": "Ring effect 34"
+            },
+            {
+              "from": 105,
+              "to": 107,
+              "label": "Ring effect 35"
+            },
+            {
+              "from": 108,
+              "to": 110,
+              "label": "Ring effect 36"
+            },
+            {
+              "from": 111,
+              "to": 113,
+              "label": "Ring effect 37"
+            },
+            {
+              "from": 114,
+              "to": 116,
+              "label": "Ring effect 38"
+            },
+            {
+              "from": 117,
+              "to": 119,
+              "label": "Ring effect 39"
+            },
+            {
+              "from": 120,
+              "to": 122,
+              "label": "Ring effect 40"
+            },
+            {
+              "from": 123,
+              "to": 125,
+              "label": "Ring effect 41"
+            },
+            {
+              "from": 126,
+              "to": 128,
+              "label": "Ring effect 42"
+            },
+            {
+              "from": 129,
+              "to": 131,
+              "label": "Ring effect 43"
+            },
+            {
+              "from": 132,
+              "to": 134,
+              "label": "Ring effect 44"
+            },
+            {
+              "from": 135,
+              "to": 137,
+              "label": "Ring effect 45"
+            },
+            {
+              "from": 138,
+              "to": 140,
+              "label": "Ring effect 46"
+            },
+            {
+              "from": 141,
+              "to": 143,
+              "label": "Ring effect 47"
+            },
+            {
+              "from": 144,
+              "to": 146,
+              "label": "Ring effect 48"
+            },
+            {
+              "from": 147,
+              "to": 149,
+              "label": "Ring effect 49"
+            },
+            {
+              "from": 150,
+              "to": 152,
+              "label": "Ring effect 50"
+            },
+            {
+              "from": 153,
+              "to": 155,
+              "label": "Ring effect 51"
+            },
+            {
+              "from": 156,
+              "to": 158,
+              "label": "Ring effect 52"
+            },
+            {
+              "from": 159,
+              "to": 161,
+              "label": "Ring effect 53"
+            },
+            {
+              "from": 162,
+              "to": 164,
+              "label": "Ring effect 54"
+            },
+            {
+              "from": 165,
+              "to": 167,
+              "label": "Ring effect 55"
+            },
+            {
+              "from": 168,
+              "to": 170,
+              "label": "Ring effect 56"
+            },
+            {
+              "from": 171,
+              "to": 173,
+              "label": "Ring effect 57"
+            },
+            {
+              "from": 174,
+              "to": 176,
+              "label": "Ring effect 58"
+            },
+            {
+              "from": 177,
+              "to": 179,
+              "label": "Ring effect 59"
+            },
+            {
+              "from": 180,
+              "to": 182,
+              "label": "Ring effect 60"
+            },
+            {
+              "from": 183,
+              "to": 185,
+              "label": "Ring effect 61"
+            },
+            {
+              "from": 186,
+              "to": 188,
+              "label": "Ring effect 62"
+            },
+            {
+              "from": 189,
+              "to": 191,
+              "label": "Ring effect 63"
+            },
+            {
+              "from": 192,
+              "to": 194,
+              "label": "Ring effect 64"
+            },
+            {
+              "from": 195,
+              "to": 197,
+              "label": "Ring effect 65"
+            },
+            {
+              "from": 198,
+              "to": 200,
+              "label": "Ring effect 66"
+            },
+            {
+              "from": 201,
+              "to": 203,
+              "label": "Ring effect 67"
+            },
+            {
+              "from": 204,
+              "to": 206,
+              "label": "Ring effect 68"
+            },
+            {
+              "from": 207,
+              "to": 209,
+              "label": "Ring effect 69"
+            },
+            {
+              "from": 210,
+              "to": 212,
+              "label": "Ring effect 70"
+            },
+            {
+              "from": 213,
+              "to": 215,
+              "label": "Ring effect 71"
+            },
+            {
+              "from": 216,
+              "to": 218,
+              "label": "Ring effect 72"
+            },
+            {
+              "from": 219,
+              "to": 255,
+              "label": "Ring effect 73"
+            }
+          ]
+        },
+        {
+          "name": "Ring effect speed",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 1 red",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 1 green",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 1 blue",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 1 lime",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 2 red",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 2 green",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 2 blue",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 2 lime",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 3 red",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 3 green",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 3 blue",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 3 lime",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 4 red",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 4 green",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 4 blue",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 4 lime",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 5 red",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 5 green",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 5 blue",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 5 lime",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 6 red",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 6 green",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 6 blue",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 6 lime",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 7 red",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 7 green",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 7 blue",
+          "attribute": "generic"
+        },
+        {
+          "name": "Pixel 7 lime",
+          "attribute": "generic"
+        }
+      ]
+    }
+  ]
+}
