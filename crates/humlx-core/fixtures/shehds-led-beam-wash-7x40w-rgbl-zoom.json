@@ -36,46 +36,41 @@
         {
           "name": "Strobe",
           "attribute": "shutter",
-          "default": 32,
-          "highlight": 32,
+          "default": 105,
+          "highlight": 105,
           "capabilities": [
             {
               "from": 0,
-              "to": 31,
-              "label": "Closed"
+              "to": 3,
+              "label": "Off"
             },
             {
-              "from": 32,
-              "to": 63,
-              "label": "Open"
-            },
-            {
-              "from": 64,
-              "to": 95,
+              "from": 4,
+              "to": 103,
               "label": "Strobe slow to fast"
             },
             {
-              "from": 96,
-              "to": 127,
+              "from": 104,
+              "to": 107,
               "label": "Open"
             },
             {
-              "from": 128,
-              "to": 159,
-              "label": "Random flash slow"
+              "from": 108,
+              "to": 207,
+              "label": "Strobe slow to fast"
             },
             {
-              "from": 160,
-              "to": 191,
+              "from": 208,
+              "to": 212,
               "label": "Open"
             },
             {
-              "from": 192,
-              "to": 223,
-              "label": "Random flash medium"
+              "from": 213,
+              "to": 251,
+              "label": "Random strobe"
             },
             {
-              "from": 224,
+              "from": 252,
               "to": 255,
               "label": "Open"
             }
@@ -94,7 +89,7 @@
           "attribute": "blue"
         },
         {
-          "name": "Lime",
+          "name": "Lemon",
           "attribute": "lime"
         },
         {
@@ -146,7 +141,7 @@
             {
               "from": 40,
               "to": 49,
-              "label": "White"
+              "label": "Lemon"
             },
             {
               "from": 50,
@@ -166,7 +161,7 @@
             {
               "from": 80,
               "to": 89,
-              "label": "Ivory white"
+              "label": "Ivory lemon"
             },
             {
               "from": 90,
@@ -950,46 +945,41 @@
         {
           "name": "Strobe",
           "attribute": "shutter",
-          "default": 32,
-          "highlight": 32,
+          "default": 105,
+          "highlight": 105,
           "capabilities": [
             {
               "from": 0,
-              "to": 31,
-              "label": "Closed"
+              "to": 3,
+              "label": "Off"
             },
             {
-              "from": 32,
-              "to": 63,
-              "label": "Open"
-            },
-            {
-              "from": 64,
-              "to": 95,
+              "from": 4,
+              "to": 103,
               "label": "Strobe slow to fast"
             },
             {
-              "from": 96,
-              "to": 127,
+              "from": 104,
+              "to": 107,
               "label": "Open"
             },
             {
-              "from": 128,
-              "to": 159,
-              "label": "Random flash slow"
+              "from": 108,
+              "to": 207,
+              "label": "Strobe slow to fast"
             },
             {
-              "from": 160,
-              "to": 191,
+              "from": 208,
+              "to": 212,
               "label": "Open"
             },
             {
-              "from": 192,
-              "to": 223,
-              "label": "Random flash medium"
+              "from": 213,
+              "to": 251,
+              "label": "Random strobe"
             },
             {
-              "from": 224,
+              "from": 252,
               "to": 255,
               "label": "Open"
             }
@@ -1008,7 +998,7 @@
           "attribute": "blue"
         },
         {
-          "name": "Lime",
+          "name": "Lemon",
           "attribute": "lime"
         },
         {
@@ -1060,7 +1050,7 @@
             {
               "from": 40,
               "to": 49,
-              "label": "White"
+              "label": "Lemon"
             },
             {
               "from": 50,
@@ -1080,7 +1070,7 @@
             {
               "from": 80,
               "to": 89,
-              "label": "Ivory white"
+              "label": "Ivory lemon"
             },
             {
               "from": 90,
@@ -1834,7 +1824,7 @@
           "attribute": "generic"
         },
         {
-          "name": "Pixel 1 lime",
+          "name": "Pixel 1 lemon",
           "attribute": "generic"
         },
         {
@@ -1850,7 +1840,7 @@
           "attribute": "generic"
         },
         {
-          "name": "Pixel 2 lime",
+          "name": "Pixel 2 lemon",
           "attribute": "generic"
         },
         {
@@ -1866,7 +1856,7 @@
           "attribute": "generic"
         },
         {
-          "name": "Pixel 3 lime",
+          "name": "Pixel 3 lemon",
           "attribute": "generic"
         },
         {
@@ -1882,7 +1872,7 @@
           "attribute": "generic"
         },
         {
-          "name": "Pixel 4 lime",
+          "name": "Pixel 4 lemon",
           "attribute": "generic"
         },
         {
@@ -1898,7 +1888,7 @@
           "attribute": "generic"
         },
         {
-          "name": "Pixel 5 lime",
+          "name": "Pixel 5 lemon",
           "attribute": "generic"
         },
         {
@@ -1914,7 +1904,7 @@
           "attribute": "generic"
         },
         {
-          "name": "Pixel 6 lime",
+          "name": "Pixel 6 lemon",
           "attribute": "generic"
         },
         {
@@ -1930,7 +1920,7 @@
           "attribute": "generic"
         },
         {
-          "name": "Pixel 7 lime",
+          "name": "Pixel 7 lemon",
           "attribute": "generic"
         }
       ]
