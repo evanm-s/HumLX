@@ -323,7 +323,9 @@ mod tests {
         assert_eq!(wash.mode("8-bit (16ch)").unwrap().channels.len(), 16);
         assert_eq!(wash.mode("16-bit (23ch)").unwrap().channels.len(), 23);
         assert_eq!(wash.mode("HSIC (16ch)").unwrap().channels.len(), 16);
-        let bee = library.get("shehds/led-beam-wash-7x40w-rgbl-zoom").expect("shehds 7x40w");
+        let bee = library
+            .get("shehds/led-beam-wash-7x40w-rgbl-zoom")
+            .expect("shehds 7x40w");
         assert_eq!(bee.mode("24ch").unwrap().channels.len(), 24);
         assert_eq!(bee.mode("54ch").unwrap().channels.len(), 54);
         let resolume = library.get(RESOLUME).expect("resolume");
